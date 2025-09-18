@@ -1,0 +1,16 @@
+.corousel>div>.slick-prev:before {
+    margin-left: -12px ;
+}
+
+/* .spin {
+    animation: spin 1s linear 2;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+} */

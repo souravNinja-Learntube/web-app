@@ -1,0 +1,7 @@
+.parent-custom-radial-gradient {
+    background: radial-gradient(50% 50% at 50% 50%, #26496A 0%, #182C3F 100%);
+}
+
+.card-box-shadow {
+    box-shadow: 0px 0px 10px 0px #1CB05E;
+}

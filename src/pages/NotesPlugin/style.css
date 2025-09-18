@@ -1,0 +1,59 @@
+.ProseMirror-focused {
+    outline: none;
+}
+
+pre {
+    background: #0D0D0D;
+    color: #FFF;
+    font-family: 'JetBrainsMono', monospace;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+}
+
+pre code {
+    color: inherit;
+    padding: 0;
+    background: none;
+    font-size: 0.8rem;
+}
+
+h1.tiptap-heading {
+    font-weight: bolder;
+    font-size: 1.5rem;
+}
+
+h2.tiptap-heading {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+ul.tiptap-bulletList {
+    list-style: disc;
+    padding-left: 2rem;
+}
+
+ol.tiptap-orderedList {
+    list-style: decimal;
+    padding-left: 2rem;
+}
+
+blockquote.tiptap-blockquote {
+    border-left: 3px solid gray;
+    margin: 1rem 2rem;
+    padding-left: 1rem;
+}
+
+hr {
+    font-weight: bold;
+    padding: 0.02rem;
+    margin: 1rem 0rem;
+    background: gray;
+}
+
+.ProseMirror p.is-editor-empty:first-child::before {
+    color: #adb5bd;
+    content: attr(data-placeholder);
+    float: left;
+    height: 100%;
+    pointer-events: none;
+}

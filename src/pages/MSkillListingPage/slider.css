@@ -1,0 +1,12 @@
+.corousel>div>.slick-prev:before {
+    margin-left: -12px ;
+}
+
+
+.dialog-corousel>div>.slick-prev:before {
+    margin-left : -10px;
+
+}
+.dialog-corousel>div>.slick-prev:after {
+    margin-right : -10px;
+}

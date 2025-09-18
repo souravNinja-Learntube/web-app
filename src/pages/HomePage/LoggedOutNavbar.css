@@ -1,0 +1,14 @@
+.input::placeholder{
+    color : black
+}
+
+.slick-slider {
+    padding-left: -10px;
+}
+.arrow-scroll>div>.slick-prev:before {
+    color: #13B384 !important;
+}
+
+.arrow-scroll>div>.slick-next:before {
+    color: #13B384 !important;
+}

@@ -1,0 +1,15 @@
+.mskillbanner-basic-linear-gradient {
+    background: linear-gradient(180deg, #086788 0%, #42AED3 100%);
+}
+
+.mskillbanner-basic-unlock-background-gradient {
+    background: linear-gradient(91.54deg, #F59E0B 1.36%, #FFCE31 100%);
+}
+
+.mskillbanner-job-background-gradient {
+    background: linear-gradient(238.65deg, #13A0BD 20%, #086788 89.97%);
+}
+
+.coursecreator-box-shadow {
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.11);
+}

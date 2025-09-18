@@ -1,0 +1,11 @@
+.job-scroll>div>.slick-prev:before {
+    color: #13B384 !important;
+}
+
+.job-scroll>div>.slick-next:before {
+    color: #13B384 !important;
+}
+
+.button-gradient-background {
+    background: linear-gradient(238.65deg, #13A0BD 20%, #086788 89.97%);
+}

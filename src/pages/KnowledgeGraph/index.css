@@ -1,0 +1,6 @@
+/* styles.css or your custom stylesheet */
+.placeholder-style::placeholder {
+    color: white; /* Change this color to your desired placeholder text color */
+    opacity: 0.5;
+  }
+  

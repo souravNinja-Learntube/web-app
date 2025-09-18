@@ -1,0 +1,14 @@
+[
+      {
+            "relation": [
+                  "delegate_permission/common.handle_all_urls"
+            ],
+            "target": {
+                  "namespace": "android_app",
+                  "package_name": "ai.learntube.app.twa",
+                  "sha256_cert_fingerprints": [
+                        "21:DF:43:B3:82:E8:D9:95:DB:8D:FD:0C:5A:EF:A2:EA:B2:0F:AE:3B:8A:A6:41:71:99:54:2D:81:A2:45:67:B5"
+                  ]
+            }
+      }
+]

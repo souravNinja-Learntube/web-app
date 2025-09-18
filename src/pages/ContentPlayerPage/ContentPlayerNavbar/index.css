@@ -1,0 +1,5 @@
+.certificatePreview-background-gradient {
+    background: 
+      linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)),
+      linear-gradient(91.75deg, #C1A43F 0.83%, #FDF9A2 101.63%);
+}
